@@ -28,11 +28,11 @@ Windows and macOS warn you the first time, because the game has no paid certific
 
 **Mac**
 
-1. The zip becomes a folder. Open it and move the app "Mystic Mayhem 2" from there into your Applications folder. Do not move the whole folder, and do not leave the app in Downloads: it could not update itself there.
+1. The zip becomes a folder. Open it and move the app "Mystic Mayhem 2" from there into your Applications folder. If your account may not change that folder, leave the app where it is.
 2. Double-click it. Your Mac says that it was not opened. Click "Done".
 3. Open System Settings, click "Privacy & Security" and scroll down to "Security".
 4. Next to "Mystic Mayhem 2 was blocked to protect your Mac" click "Open Anyway", then "Open Anyway" once more.
-5. Enter the password of your Mac.
+5. Enter the password of an administrator of your Mac. That is needed once and not for updates.
 
 **Linux**
 
@@ -44,6 +44,8 @@ Windows and macOS warn you the first time, because the game has no paid certific
 The main menu shows your version at the bottom left. The button there looks for a newer one. When it is loaded, the same button says "Update and restart".
 
 You do not have to press it. The game also looks here when it starts and every hour, loads the new version in the background and installs it when you quit. Most updates load only what changed.
+
+On a Mac where the game may not replace itself, the new version goes into the Applications folder of your home folder. The old app then opens the new one, so you can go on using the same icon.
 
 You can switch this off in Options, on the Help page: "Automatic updates". The game only reads files from here. It sends nothing about you or how you play.
 

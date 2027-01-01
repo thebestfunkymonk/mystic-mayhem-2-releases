@@ -1,5 +1,16 @@
 # Changes
 
+## 1.8.1
+
+**Portraits**
+
+- Ten fighters have new portraits, drawn with brush and ink. They are on the select page, before and after a match, in the strip that opens a Mayhem and beside the health bars.
+
+**Updates on a Mac**
+
+- Updates now also work on an account without administrator rights, and they ask for no password. If the game may not replace itself, the new version goes into the Applications folder of your home folder. The old app then opens the new one, so you can go on using the same icon.
+- Where 1.6.0, 1.7.0 or 1.8.0 only offers "Open the download page", install this version by hand once. After that the updates come by themselves.
+
 ## 1.8.0
 
 **The Mindslayer**
