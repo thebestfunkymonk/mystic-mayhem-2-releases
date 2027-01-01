@@ -2,7 +2,7 @@
 
 A 2D fighting game for Windows, Mac and Linux. You aim your attacks, your spells and your guard with the mouse or the right stick. There are ten fighters, matches for two people on one machine or online, and a single-player mode with bosses and cards.
 
-![Nasim against Briar in the Overgrown Yard](pictures/fight.png)
+![Valen against Briar in the Unquiet Yard](pictures/fight.png)
 
 ## Download
 
@@ -41,7 +41,9 @@ Windows and macOS warn you the first time, because the game has no paid certific
 
 ## Updates
 
-The game looks here for a newer version when it starts. It loads the new version in the background and installs it when you quit. Most updates load only what changed. While it does that, the main menu says so beside the version number.
+The main menu shows your version at the bottom left. The button there looks for a newer one. When it is loaded, the same button says "Update and restart".
+
+You do not have to press it. The game also looks here when it starts and every hour, loads the new version in the background and installs it when you quit. Most updates load only what changed.
 
 You can switch this off in Options, on the Help page: "Automatic updates". The game only reads files from here. It sends nothing about you or how you play.
 
@@ -73,7 +75,7 @@ These are the buttons at the start. The lessons in the Academy explain them.
 | Throw | F | X |
 | Mayhem, the strongest attack | C | LB and RB together |
 
-The gamepad column has the names of an Xbox gamepad. Gamepads for PlayStation and Switch work too, and the game shows their names.
+The gamepad column has the names of an Xbox gamepad. Gamepads for PlayStation and Switch work too, and the game shows their names. On a Mac this includes the controllers of the Switch 2. Windows and Linux do not pass those on yet.
 
 ## Problems
 

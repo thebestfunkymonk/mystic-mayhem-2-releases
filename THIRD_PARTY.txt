@@ -520,8 +520,8 @@ Apache License
 
 None of this software is inside the game. Only what was made with it is.
 
-Story pictures and fighter portraits, except Name Pending's: Retro Diffusion, run on the maker's own
-computer.
+Story pictures and fighter portraits use OpenAI's GPT Image and the game's pixel art tools.
+Code draws Name Pending.
 Music: ACE-Step 1.5 (turbo), ACE Studio and StepFun, MIT licence, run on the maker's own computer.
 Announcer: Qwen3-TTS-12Hz-1.7B-VoiceDesign, Qwen team (Alibaba), Apache licence 2.0, run with
 mlx-audio by Prince Canuma, MIT licence. The voice was designed from a written description. No real
