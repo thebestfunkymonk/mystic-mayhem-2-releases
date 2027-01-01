@@ -1,5 +1,14 @@
 # Changes
 
+## 1.9.0
+
+**Pictures**
+
+- Ten fighters have new bodies, with clearer faces, hands and clothes. Eleanor keeps her angular shape. What can be hit and how far a blow reaches is the same as in 1.8.1.
+- Eight people and six monsters of the Gauntlet have new bodies too, and so have Sorrel's cat and hawk and Valen's zombie and ghoul.
+- All ten portraits are drawn again over the new bodies, with brush and ink. On the select page they fill their side of the screen.
+- All 24 pictures of the story are new, with brush and ink as well. They are in the Gauntlet and in the Collection.
+
 ## 1.8.1
 
 **Portraits**

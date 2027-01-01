@@ -520,8 +520,8 @@ Apache License
 
 None of this software is inside the game. Only what was made with it is.
 
-Story pictures use OpenAI's GPT Image and the game's pixel art tools.
-Fighter portraits use Google's Nano Banana 3 for the brush lines, over the game's own models.
+Story pictures and fighter portraits use Google's Nano Banana 3 for the brush lines and shadows, the
+portraits over the game's own models. Programs written for this game set the colors and the pixels.
 Code draws Name Pending.
 Music: ACE-Step 1.5 (turbo), ACE Studio and StepFun, MIT licence, run on the maker's own computer.
 Announcer: Qwen3-TTS-12Hz-1.7B-VoiceDesign, Qwen team (Alibaba), Apache licence 2.0, run with
