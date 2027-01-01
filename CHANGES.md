@@ -1,5 +1,22 @@
 # Changes
 
+## 1.8.0
+
+**The Mindslayer**
+
+- A new fighter, the eleventh: a psychic aberration with four long tentacles on the face. Slow on the floor, dangerous for everybody who shoots or summons.
+- They do not jump. Up lifts them off the floor, and the directions steer them through the air. Floating takes 10 mana a second. Without mana they sink.
+- Direct turns shots around and wins creatures over: zombies, animals and Monte's copies fight their own maker for 10 seconds. Each creature takes 20 mana.
+- Draining Ray takes up to 50 mana and half of the stamina from the enemy and gives both to the Mindslayer. It is ready again after 12 seconds.
+- Telekinetics tears a piece out of the background. Hold the button and it is a shield, release and it flies.
+- Their Mayhem lifts the enemy into the air, and the directions say where they are slammed.
+- In the Gauntlet they have a story of their own and 14 cards. Direct wins over monsters there, up to half of them at a time.
+- The Academy has five combo trials for them.
+
+**Other changes**
+
+- On the title the word "new!" beside the version no longer covers a letter of "Press any button".
+
 ## 1.7.0
 
 **Controls**

@@ -1,6 +1,6 @@
 # Mystic Mayhem 2
 
-A 2D fighting game for Windows, Mac and Linux. You aim your attacks, your spells and your guard with the mouse or the right stick. There are ten fighters, matches for two people on one machine or online, and a single-player mode with bosses and cards.
+A 2D fighting game for Windows, Mac and Linux. You aim your attacks, your spells and your guard with the mouse or the right stick. There are eleven fighters, matches for two people on one machine or online, and a single-player mode with bosses and cards.
 
 ![Valen against Briar in the Unquiet Yard](pictures/fight.png)
 
@@ -52,7 +52,7 @@ You can switch this off in Options, on the Help page: "Automatic updates". The g
 - Gauntlet: the single-player mode. Three acts with monsters, bosses, platform courses, shops, and cards that change your moves. Every fighter has a story of their own.
 - Versus: two people on one machine, or one against the computer at six levels.
 - Online: two people over the internet. One hosts, the other joins by address.
-- Academy: 17 lessons, 50 combo trials and a training room with hit boxes and frame data.
+- Academy: 17 lessons, 55 combo trials and a training room with hit boxes and frame data.
 - Nine arenas, replays and 45 awards.
 - Every fighting button can be changed.
 
